@@ -1,5 +1,9 @@
-
 services:
   ovumcy:
+    environment:
+      TRUST_PROXY_ENABLED: "true"
+      TRUSTED_PROXIES: "192.168.3.3"
+      PROXY_HEADER: "X-Real-IP"
+
     ports: !override
       - "8080:8080"
